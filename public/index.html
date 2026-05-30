@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommender - AI Powered</title>
+    <link rel="stylesheet" href="/public/style.css">
+    <link rel="shortcut icon" href="/public/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="stars"></div>
+    
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">🎬 CineMatch</h1>
+                <p class="subtitle">AI-Powered Movie Recommendations</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="search-section">
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="movieInput" 
+                        class="search-input" 
+                        placeholder="Search for a movie you love..."
+                        autocomplete="off"
+                    >
+                    <button id="searchBtn" class="search-button">
+                        <span class="button-text">Find Recommendations</span>
+                        <span class="button-icon">→</span>
+                    </button>
+                </div>
+                <p class="search-hint">Enter any movie title to get AI-powered recommendations</p>
+            </div>
+
+            <!-- Loading State -->
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Finding perfect recommendations for you...</p>
+            </div>
+
+            <!-- Results Section -->
+            <div id="results" class="results hidden">
+                <div class="results-header">
+                    <h2>✨ Your Personalized Recommendations</h2>
+                    <p id="movieSearched" class="searched-movie"></p>
+                </div>
+
+                <div id="statusMessage" class="status-message"></div>
+
+                <div id="recommendationsList" class="recommendations-grid">
+                    <!-- Recommendations will be inserted here -->
+                </div>
+
+                <button id="resetBtn" class="reset-button">← Search Again</button>
+            </div>
+
+            <!-- Error State -->
+            <div id="error" class="error-message hidden"></div>
+        </main>
+
+        <footer class="footer">
+            <p>Powered by AI | Movie recommendations based on your preferences</p>
+        </footer>
+    </div>
+
+    <script src="/public/script.js"></script>
+</body>
+</html>
