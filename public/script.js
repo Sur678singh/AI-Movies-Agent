@@ -1,5 +1,5 @@
 // Configuration
-const API_URL = 'http://localhost:8000'; 
+const API_URL = 'https://ai-movies-agent.onrender.com'; 
 
 // DOM Elements
 const movieInput = document.getElementById('movieInput');
