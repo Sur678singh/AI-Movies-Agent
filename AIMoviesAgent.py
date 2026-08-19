@@ -14,7 +14,7 @@ import requests,re,os
 # **************************************** Load ENv And LLM *******************************
 load_dotenv()
 # llm
-llm=ChatGroq(model='llama-3.1-8b-instant', temperature=0.2)
+llm=ChatGroq(model='openai/gpt-oss-120b', temperature=0.2)
 
 # *************************************** load Pickel file *******************************
 movies=pd.read_csv('mymoviedb.csv')
